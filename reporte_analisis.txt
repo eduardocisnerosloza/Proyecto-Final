@@ -1,0 +1,33 @@
+REPORTE DE PREDICCION DE CALIDAD DEL AIRE
+=========================================
+
+ZONA: Centro Historico (ID: 1)
+  Clima Actual: Viento 6.3 km/h, Humedad 32.7%
+  Contaminacion Actual (PM2.5): 27.28
+  PREDICCION 24H (PM2.5): 27.00
+  ESTADO: ALERTA - Se requieren medidas de mitigacion.
+-----------------------------------------
+ZONA: Zona Industrial (ID: 2)
+  Clima Actual: Viento 8.9 km/h, Humedad 59.0%
+  Contaminacion Actual (PM2.5): 50.11
+  PREDICCION 24H (PM2.5): 59.69
+  ESTADO: ALERTA - Se requieren medidas de mitigacion.
+-----------------------------------------
+ZONA: Norte Residencial (ID: 3)
+  Clima Actual: Viento 23.2 km/h, Humedad 61.6%
+  Contaminacion Actual (PM2.5): 12.32
+  PREDICCION 24H (PM2.5): 9.91
+  ESTADO: Normal.
+-----------------------------------------
+ZONA: Sur Comercial (ID: 4)
+  Clima Actual: Viento 9.5 km/h, Humedad 88.3%
+  Contaminacion Actual (PM2.5): 51.36
+  PREDICCION 24H (PM2.5): 54.61
+  ESTADO: ALERTA - Se requieren medidas de mitigacion.
+-----------------------------------------
+ZONA: Valle (ID: 5)
+  Clima Actual: Viento 30.4 km/h, Humedad 56.2%
+  Contaminacion Actual (PM2.5): 34.25
+  PREDICCION 24H (PM2.5): 32.80
+  ESTADO: ALERTA - Se requieren medidas de mitigacion.
+-----------------------------------------
